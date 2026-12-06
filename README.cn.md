@@ -47,12 +47,27 @@ x install iredis
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-06 | 0 | 1 | 2 | 0 | 1 | 1 |
-| 90d | 2026-09-06 | 0 | 6 | 3 | 0 | 1 | 8 |
-| last180d | 2026-06-08 | 0 | 9 | 3 | 0 | 1 | 11 |
-| 360d | 2025-12-10 | 1 | 25 | 3 | 5 | 1 | 57 |
-| last720d | 2024-12-15 | 3 | 28 | 3 | 8 | 2 | 106 |
+| 30d | 2026-11-06 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 0 | 1 | 2 | 0 | 1 | 0 |
+| 90d | 2026-09-07 | 0 | 6 | 3 | 0 | 1 | 0 |
+| last180d | 2026-06-09 | 0 | 9 | 3 | 0 | 1 | 0 |
+| 360d | 2025-12-11 | 1 | 25 | 3 | 5 | 1 | 0 |
+| last720d | 2024-12-16 | 3 | 27 | 3 | 8 | 2 | 106 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/iredis) 上共有 **32** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**17** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.16.1` | ✅ latest |
+| Debian 14 | `1.16.1` | ✅ latest |
+| Debian 13 | `1.15.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.15.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.14.1` | ⚠️ outdated |
+| Homebrew | `1.16.1` | ✅ latest |
+| Nix unstable | `1.16.1` | ✅ latest |
+| openSUSE Tumbleweed | `1.16.1` | ✅ latest |
 
 ## 改进这些数据
 
@@ -63,4 +78,4 @@ iredis 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T09:15:06Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:22:46Z._
