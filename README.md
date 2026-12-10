@@ -37,7 +37,7 @@ Total: **27,241** lines of code across **72** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,764 · **Forks**: 120 · **Open issues**: 228 · **Contributors**: 34
+- **Stars**: 2,764 · **Forks**: 120 · **Open issues**: 228 · **Contributors**: 33
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **27,241** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-10 | 0 | 1 | 2 | 0 | 1 | 1 |
-| 90d | 2026-09-10 | 0 | 6 | 3 | 0 | 1 | 8 |
-| last180d | 2026-06-12 | 0 | 9 | 3 | 0 | 1 | 11 |
-| 360d | 2025-12-14 | 1 | 25 | 3 | 5 | 1 | 57 |
-| last720d | 2024-12-19 | 3 | 27 | 3 | 8 | 2 | 104 |
+| 30d | 2026-11-10 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-11 | 0 | 1 | 2 | 0 | 1 | 1 |
+| 90d | 2026-09-11 | 0 | 6 | 3 | 0 | 1 | 8 |
+| last180d | 2026-06-13 | 0 | 9 | 3 | 0 | 1 | 11 |
+| 360d | 2025-12-15 | 1 | 25 | 3 | 5 | 1 | 57 |
+| last720d | 2024-12-20 | 3 | 27 | 3 | 8 | 2 | 104 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for iredis lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:57:18Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:08:13Z._
