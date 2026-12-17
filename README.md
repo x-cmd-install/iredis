@@ -24,6 +24,16 @@ Total: **27,241** lines of code across **72** files in the top 5 languages.
 | Svg | 210 | 0 | 4 | 1 |
 | Toml | 48 | 1 | 6 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.1 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (3/10) — Found 3/10 approved changesets -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/laixintao/iredis>
@@ -47,12 +57,12 @@ Total: **27,241** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-17 | 0 | 1 | 2 | 0 | 1 | 1 |
-| 90d | 2026-09-17 | 0 | 5 | 3 | 0 | 1 | 7 |
-| last180d | 2026-06-19 | 0 | 9 | 3 | 0 | 1 | 11 |
-| 360d | 2025-12-21 | 1 | 25 | 3 | 5 | 1 | 57 |
-| last720d | 2024-12-26 | 3 | 27 | 3 | 8 | 2 | 104 |
+| 30d | 2026-11-17 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-18 | 0 | 1 | 2 | 0 | 1 | 1 |
+| 90d | 2026-09-18 | 0 | 5 | 3 | 0 | 1 | 7 |
+| last180d | 2026-06-20 | 0 | 9 | 3 | 0 | 1 | 11 |
+| 360d | 2025-12-22 | 1 | 25 | 3 | 5 | 1 | 57 |
+| last720d | 2024-12-27 | 3 | 27 | 3 | 8 | 2 | 104 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for iredis lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:08:50Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:10:27Z._
