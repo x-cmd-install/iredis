@@ -1,13 +1,42 @@
-- repo: termux
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: iredis
-  binname: iredis
+  binnames:
+    - iredis
   visiblename: iredis
-  version: 1.16.1
-  origversion: null
-  status: newest
-  summary: Interactive CLI for Redis with auto-completion and syntax highlighting
+  version: 1.15.1
+  origversion: 1.15.1-2
+  status: outdated
   maintainers:
-    - gouranga.das.khulna@gmail.com
+    - daniel@debian.org
+  categories:
+    - database
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: iredis
+  binnames:
+    - iredis
+  visiblename: iredis
+  version: 1.13.0
+  origversion: 1.13.0-1
+  status: outdated
+  maintainers:
+    - daniel.baumann@progress-linux.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: iredis
+  binnames:
+    - iredis
+  visiblename: iredis
+  version: 1.15.1
+  origversion: 1.15.1-2
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - misc
 - repo: aur
   srcname: iredis
   binname: iredis
@@ -49,6 +78,19 @@
     - misc
 - repo: debian_14
   subrepo: forky/main
+  srcname: iredis
+  binnames:
+    - iredis
+  visiblename: iredis
+  version: 1.16.1
+  origversion: 1.16.1-3
+  status: newest
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
   srcname: iredis
   binnames:
     - iredis
@@ -218,19 +260,6 @@
   categories:
     - Unspecified
 - repo: parrot
-  subrepo: parrot-updates/main
-  srcname: iredis
-  binnames:
-    - iredis
-  visiblename: iredis
-  version: 1.15.1
-  origversion: 1.15.1-2
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - misc
-- repo: parrot
   subrepo: parrot/main
   srcname: iredis
   binnames:
@@ -243,34 +272,8 @@
     - daniel@debian.org
   categories:
     - misc
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: iredis
-  binnames:
-    - iredis
-  visiblename: iredis
-  version: 1.15.1
-  origversion: 1.15.1-2
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - database
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: iredis
-  binnames:
-    - iredis
-  visiblename: iredis
-  version: 1.13.0
-  origversion: 1.13.0-1
-  status: outdated
-  maintainers:
-    - daniel.baumann@progress-linux.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: iredis
   binnames:
     - iredis
@@ -282,19 +285,18 @@
     - daniel@debian.org
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
+- repo: termux
   srcname: iredis
-  binnames:
-    - iredis
+  binname: iredis
   visiblename: iredis
   version: 1.16.1
-  origversion: 1.16.1-3
+  origversion: null
   status: newest
+  summary: Interactive CLI for Redis with auto-completion and syntax highlighting
   maintainers:
-    - daniel@debian.org
+    - gouranga.das.khulna@gmail.com
   categories:
-    - misc
+    - Databases
 - repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: iredis
@@ -386,3 +388,16 @@
     - daniel@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: iredis
+  binname: iredis
+  visiblename: iredis
+  version: 1.16.1
+  origversion: 1.16.1-1
+  status: newest
+  summary: Terminal client for Redis with auto-completion and syntax highlighting.
+  maintainers:
+    - a-wing@aur
+    - lilac@aur
+  licenses:
+    - BSD-3-Clause
