@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,764 · **Forks**: 122 · **Open issues**: 228 · **Contributors**: 32
+- **Stars**: 2,764 · **Forks**: 123 · **Open issues**: 228 · **Contributors**: 32
 
 ## Totals (cumulative)
 
@@ -57,12 +57,27 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 3 | 0 | 1 | 0 |
-| 90d | 2026-10-01 | 0 | 1 | 3 | 0 | 1 | 1 |
-| last180d | 2026-07-03 | 0 | 9 | 4 | 0 | 1 | 11 |
-| 360d | 2026-01-04 | 1 | 25 | 4 | 5 | 1 | 57 |
-| last720d | 2025-01-09 | 3 | 27 | 4 | 8 | 2 | 104 |
+| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 3 | 0 | 1 | 0 |
+| 90d | 2026-10-02 | 0 | 1 | 3 | 0 | 1 | 1 |
+| last180d | 2026-07-04 | 0 | 9 | 4 | 0 | 1 | 11 |
+| 360d | 2026-01-05 | 1 | 25 | 4 | 5 | 1 | 57 |
+| last720d | 2025-01-10 | 3 | 27 | 4 | 8 | 2 | 104 |
+
+## Distribution status
+
+Reported by **33** distros on [repology.org](https://repology.org/project/iredis). **15** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.16.1` | ✅ latest |
+| Debian 14 | `1.16.1` | ✅ latest |
+| Debian 13 | `1.15.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.15.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.14.1` | ⚠️ outdated |
+| Homebrew | `1.16.1` | ✅ latest |
+| Nix unstable | `1.16.1` | ✅ latest |
+| openSUSE Tumbleweed | `1.16.1` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +88,4 @@ Install metadata for iredis lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:26:30Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:31:04Z._
